@@ -2,7 +2,7 @@
 
 An end-to-end Power BI project analysing a survey of 630 data professionals, taken in June 2022.
 
-![Dashboard](dashboard.png)
+![Dashboard](Dashboard.png.png)
 
 ## Key findings
 
@@ -23,6 +23,6 @@ Power BI, Power Query, Excel
 
 ## Files
 
-- `dashboard.png`: picture of the dashboard
+- `Dashboard.png.png`: picture of the dashboard
 - `.pbix` file: the interactive report (open in Power BI Desktop)
 - `.xlsx` file: the raw survey data
